@@ -63,6 +63,7 @@ Because a user's Liked Videos playlist is private, you need your own free Google
 3. Go to **APIs & Services → OAuth consent screen**:
    * Select **External** and fill in the required app name/email fields.
    * Leave the app in **Testing** mode and add your Gmail address under **Test users**.
+<img width="594" height="483" alt="image" src="https://github.com/user-attachments/assets/b790b6cf-f50a-4d2e-8c16-cc57e545c56a" />
 4. Go to **APIs & Services → Credentials → + Create Credentials → OAuth client ID**:
    * Application type: **Web application**
    * Authorized redirect URIs:
